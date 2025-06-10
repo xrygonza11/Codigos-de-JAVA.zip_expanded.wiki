@@ -1,12 +1,11 @@
-01_HelloWorld
+#Conceptos Básicos
+## 01_HelloWorld
 Programa básico para imprimir en consola.
 
-02_Variables
-Declaración, inicialización y uso.
-
-Tipos primitivos: int, double, char, boolean.
-
-# Operaciones aritméticas simples.
+## 02_Variables
+- Declaración, inicialización y uso.
+- Tipos primitivos: int, double, char, boolean.
+- Operaciones aritméticas simples.
 
 ## 03_Condicionales
 - Control de flujo con if, else if, else.
