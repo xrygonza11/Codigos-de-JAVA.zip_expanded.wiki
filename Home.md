@@ -13,7 +13,7 @@ Este proyecto contiene ejemplos y ejercicios básicos en Java, organizados en ca
 * 07_POO
 * 08_Listas
 * 09_Herencia
-* 10_Abstractas
+* [10_Abstractas](https://github.com/xrygonza11/Codigos-de-JAVA.zip_expanded/wiki/Clases-Abstractas,-Interfaces-y-Static)
 * 11_Interfaces
 * 14_Static
 * 15_HashMap
