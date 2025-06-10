@@ -1,5 +1,5 @@
 ## 01_HelloWorld
-Programa básico para imprimir en consola.
+- Programa básico para imprimir en consola.
 
 ## 02_Variables
 - Declaración, inicialización y uso.
